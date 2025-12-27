@@ -29,7 +29,7 @@ In the `Jenkins-Pipeline-Code` directory, you'll find Jenkins pipeline scripts. 
 Explore the `Jenkins-Server-TF` directory to find Terraform scripts for setting up the Jenkins Server on AWS. These scripts simplify the infrastructure provisioning process.
 
 ## Kubernetes Manifests Files
-The `Kubernetes-Manifests-Files` directory holds Kubernetes manifests for deploying your application on AWS EKS. Understand and customize these files to suit your project needs.
+The `Kubernetes-Manifests-Files` directory holds Kubernetes manifests for deploying your application on AWS EKS. Understand and  customize these files to suit your project needs.
 
 ## Project Details
 🛠️ **Tools Explored:**
@@ -44,7 +44,7 @@ The `Kubernetes-Manifests-Files` directory holds Kubernetes manifests for deploy
 - EKS Cluster creation & Load Balancer configuration
 - Private ECR repositories for secure image management
 - Helm charts for efficient monitoring setup
-- GitOps with ArgoCD - the cherry on top!
+- GitOps with ArgoCD - the  cherry on top!
 
 📈 **The journey covered everything from setting up tools to deploying a Three-Tier app, ensuring data persistence, and implementing CI/CD pipelines.**
 
@@ -54,7 +54,5 @@ To get started with this project, refer to our [comprehensive guide](https://ama
 ## Contributing
 We welcome contributions! If you have ideas for enhancements or find any issues, please open a pull request or file an issue.
 
-## License
-This project is licensed under the [MIT License](LICENSE).
 
 Happy Coding! 🚀
